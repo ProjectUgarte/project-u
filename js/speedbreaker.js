@@ -258,7 +258,7 @@
         let total = 0;
         for (const rel of releases) {
           for (const a of rel.assets || []) {
-            if (!/\.sha256$/.test(a.name)) total += a.download_count || 0;
+            if (!/(\.sha256|-update\.json(\.sig)?)$/.test(a.name)) total += a.download_count || 0;
           }
         }
         return total;

@@ -34,7 +34,7 @@ jobs:
           count() {
             # Prints the total rounded down to the ten, or null if the repository can't be read.
             if body=$(gh api "repos/$1/releases?per_page=100" 2>/dev/null); then
-              echo "$body" | jq '[.[].assets[] | select(.name | test("\\.sha256$") | not) | .download_count] | add // 0 | (. / 10 | floor) * 10'
+              echo "$body" | jq '[.[].assets[] | select(.name | test("(\\.sha256|-update\\.json(\\.sig)?)$") | not) | .download_count] | add // 0 | (. / 10 | floor) * 10'
             else
               echo null
             fi
