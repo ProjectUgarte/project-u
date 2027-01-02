@@ -46,21 +46,21 @@ SITE = "https://projectugarte.com"
 # release/art/carbon-cliff-source.webp, like MW's sb-hero-chase-cam-social.jpg.
 CARBON_HEAD = f"""<!-- game-head: Carbon's, from tools/build_carbon_page.py -->
   <title>SpeedBreaker: Carbon — project(u)</title>
-  <meta name="description" content="SpeedBreaker: Carbon: the definitive Need for Speed: Carbon recompilation, built from the 2006 Xbox 360 version by static recompilation. Native on Steam Deck, Steam Machine, Steam Frame, Linux and Mac, from your own disc of the USA Collector's Edition. On iPhone and iPad, sideload the experimental IPA or build it yourself. Free and unofficial. No game files included. Not affiliated with EA or Valve.">
+  <meta name="description" content="SpeedBreaker: Carbon: the definitive Need for Speed: Carbon recompilation, built from the 2006 Xbox 360 version by static recompilation. Native on Steam Deck, Steam Machine, Steam Frame, Linux, Mac and Windows (beta), from your own disc of the USA Collector's Edition. On iPhone and iPad, sideload the experimental IPA or build it yourself. Free and unofficial. No game files included. Not affiliated with EA or Valve.">
 
   <!-- Social preview: Need for Speed: Carbon's key art (EA's, credited on the Legal page) until gameplay footage replaces it. No logos. -->
   <meta property="og:type" content="website">
   <link rel="canonical" href="{SITE}/speedbreaker/carbon/">
   <meta property="og:url" content="{SITE}/speedbreaker/carbon/">
   <meta property="og:title" content="SpeedBreaker: Carbon — The 2006 Xbox 360 racer, native on Steam Deck, Steam Machine, Steam Frame and Mac">
-  <meta property="og:description" content="The definitive Need for Speed: Carbon recompilation, built from the 2006 Xbox 360 version, out for its 20th anniversary. Sharper and wider on Steam Deck, Steam Machine, Steam Frame, Linux and Mac, from your own disc. Free and unofficial. No game files included. Not affiliated with EA or Valve.">
+  <meta property="og:description" content="The definitive Need for Speed: Carbon recompilation, built from the 2006 Xbox 360 version, out for its 20th anniversary. Sharper and wider on Steam Deck, Steam Machine, Steam Frame, Linux, Mac and Windows (beta), from your own disc. Free and unofficial. No game files included. Not affiliated with EA or Valve.">
   <meta property="og:image" content="{SITE}{IMG}sb-carbon-hero-social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Need for Speed: Carbon key art: a black sports car at the edge of a cliff at night, above the lights of a city">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="SpeedBreaker: Carbon — An Unofficial Native Port">
-  <meta name="twitter:description" content="The definitive Need for Speed: Carbon recompilation, built from the 2006 Xbox 360 version. Steam Deck, Steam Machine, Steam Frame, Linux and Mac, from your own disc. No game files included. Not affiliated with EA or Valve.">
+  <meta name="twitter:description" content="The definitive Need for Speed: Carbon recompilation, built from the 2006 Xbox 360 version. Steam Deck, Steam Machine, Steam Frame, Linux, Mac and Windows (beta), from your own disc. No game files included. Not affiliated with EA or Valve.">
   <meta name="twitter:image" content="{SITE}{IMG}sb-carbon-hero-social.jpg">
   <!-- /game-head -->"""
 
